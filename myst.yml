@@ -1,0 +1,31 @@
+﻿version: 1
+project:
+  title: Manual sobre preparação de dados de pesquisa
+  short_title: Manual NDP
+  description: Diretrizes baseadas no Guia SciELO Data e no The Turing Way.
+  toc:
+    - file: index.md
+    - title: Privacidade e Ética
+      children:
+        - file: anonimizacao.md
+    - title: Estruturação
+      children:
+        - file: formatos_e_nomeacao.md
+    - title: Metadados
+      children:
+        - file: documentacao.md
+    - title: Compartilhamento
+      children:
+        - file: publicacao.md
+site:
+  template: book-theme
+  options:
+    hide_toc: false
+  nav:
+    - title: Início
+      url: index.md
+    - title: Princípios CARE
+      url: https://www.gida-global.org/
+  actions:
+    - title: Repositório GitHub
+      url: https://github.com/seu-usuario/manual-dados
