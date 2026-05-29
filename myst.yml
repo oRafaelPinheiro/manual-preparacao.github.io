@@ -19,13 +19,3 @@ project:
         - file: publicacao.md
 site:
   template: book-theme
-  options:
-    hide_toc: false
-  nav:
-    - title: Início
-      url: index.md
-    - title: Princípios CARE
-      url: https://www.gida-global.org/
-  actions:
-    - title: Repositório GitHub
-      url: https://github.com/seu-usuario/manual-dados
